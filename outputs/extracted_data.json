@@ -1,0 +1,76 @@
+[
+  {
+    "Pay_To": {
+      "value": "d Rupees",
+      "confidence": "0.8932",
+      "valid": "True"
+    },
+    "Amount_Words": {
+      "value": "Eiqhuly Erght lahs",
+      "confidence": "0.6697",
+      "valid": "True"
+    },
+    "Account_No": {
+      "value": "3000201008841",
+      "confidence": "0.9978",
+      "valid": "True"
+    },
+    "IFSC": {
+      "value": "SYNB0003011",
+      "confidence": "0.9957",
+      "valid": "True"
+    },
+    "MICR": {
+      "value": "300020100",
+      "confidence": "0.9978",
+      "valid": "True"
+    },
+    "Bank_Name": {
+      "value": "IFSC : SYNB0003011",
+      "confidence": "0.883",
+      "valid": "True"
+    },
+    "Drawer_Name": {
+      "value": "31",
+      "confidence": "0.9",
+      "valid": "True"
+    },
+    "Pincode": {
+      "value": "500001",
+      "confidence": "0.9986",
+      "valid": "True"
+    },
+    "OCR_Block_Count": {
+      "value": "37",
+      "confidence": "1.0",
+      "valid": "True"
+    },
+    "OCR_Avg_Confidence": {
+      "value": "0.9153",
+      "confidence": "1.0",
+      "valid": "True"
+    },
+    "OCR_Full_Text": {
+      "value": "Fiteandian 14-1320, 3TT9RT, RCRTTT, $GRTT - 500 001 14-1-320, AGAPURA, SITARAMBAGH, HYDERABAD - 500001 15 ol 3 2 0 6 SyndicateBank IFSC : SYNB0003011 (CBS) D a M M Y Y Y: Y DadabaD. Pradeep:Kumer Pay uT Erch cnì or Bearer Eiqhuly Erght lahs d Rupees 88.00,000/- Alc. No 3000201008841 K   A  4 , Payable at par at all branches of our Bank suuall SAN : 290062 08365 4 Please sign above \"083654 5000 250331: 290062\" 31",
+      "confidence": "0.9153",
+      "valid": "True"
+    },
+    "Name": {
+      "value": "d Rupees",
+      "confidence": "0.8932",
+      "valid": "True"
+    },
+    "Address": {
+      "value": "Fiteandian 14-1320, 3TT9RT, RCRTTT, $GRTT - 500 001 SyndicateBank 14-1-320, AGAPURA, SITARAMBAGH, HYDERABAD - 500001 15 ol 3 2 0 6",
+      "confidence": "0.6",
+      "valid": "True"
+    },
+    "Signature_Info": {
+      "value": "Signature area detected",
+      "confidence": "0.6",
+      "valid": "True"
+    },
+    "_page": "1",
+    "_doc_type": "Cheque"
+  }
+]

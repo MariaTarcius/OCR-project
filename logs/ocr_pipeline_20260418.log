@@ -1,0 +1,5 @@
+2026-04-18 09:20:37 | [31mERROR[0m | app | Pipeline failed: preprocess_image() got an unexpected keyword argument 'denoise'
+Traceback (most recent call last):
+  File "C:\Users\nives\Desktop\OCR project\app.py", line 477, in <module>
+    pre_path = preprocess_image(img_path, tmp, denoise=denoise)
+TypeError: preprocess_image() got an unexpected keyword argument 'denoise'
